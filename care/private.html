@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Private and internationally accredited hospitals | CHINA LINK CARE</title>
+<meta name="description" content="Private facilities often offer English-speaking staff and shorter waits. Accreditation, services and charges should be confirmed directly with each provider — a listing here is information only, not a recommendation.">
+<link rel="icon" href="favicon.webp" type="image/webp">
+<style>
+/* ============ CHINA LINK CARE — blue theme ============ */
+:root{
+  --navy:#123A63; --navy-deep:#0C2B4A; --blue:#1D5B96; --blue-2:#2E7CC4;
+  --sky:#EAF3FB; --sky-2:#F4F9FE; --line:#CFE0F0; --line-2:#E3EEF7;
+  --gold:#C79A4B; --gold-pale:#F3E6CC;
+  --ink:#17324C; --ink-2:#33516B; --muted:#6B8298;
+  --white:#FFFFFF; --wash:#F7FBFF;
+  --body:"Segoe UI","Helvetica Neue",Arial,"Microsoft YaHei",sans-serif;
+  --display:"Palatino Linotype",Georgia,"Times New Roman","Songti SC",serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--body);color:var(--ink);background:var(--white);line-height:1.65;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 26px}
+
+.topbar{position:sticky;top:0;z-index:50;background:var(--white);border-bottom:1px solid var(--line);box-shadow:0 2px 12px rgba(18,58,99,.05)}
+.topbar .in{max-width:1180px;margin:0 auto;padding:11px 26px;display:flex;align-items:center;gap:18px}
+.brand{display:flex;align-items:center;gap:11px;text-decoration:none;flex:none}
+.brand img{width:44px;height:44px;border-radius:50%}
+.brand-tx{font-family:var(--display);font-weight:800;font-size:19px;letter-spacing:.02em;color:var(--navy);line-height:1.05}
+.brand-tx small{display:block;font-family:var(--body);font-size:9.5px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);margin-top:4px}
+.nav{display:flex;align-items:center;gap:4px;margin-left:auto;flex-wrap:wrap}
+.nav a{font-size:13px;font-weight:700;color:var(--ink-2);text-decoration:none;padding:9px 11px;border-radius:6px;transition:background .16s,color .16s}
+.nav a:hover{background:var(--sky);color:var(--navy)}
+.lang{font-size:11.5px;font-weight:800;color:var(--navy);background:var(--sky);border:1px solid var(--line);border-radius:5px;padding:6px 9px;text-decoration:none;letter-spacing:.06em}
+.btn-top{font-size:13px;font-weight:800;color:#fff;background:var(--blue);text-decoration:none;padding:10px 16px;border-radius:6px;white-space:nowrap;box-shadow:0 3px 0 var(--navy-deep);transition:transform .15s}
+.btn-top:hover{transform:translateY(-1px)}
+.nav-toggle{display:none;background:none;border:0;font-size:24px;color:var(--navy);cursor:pointer}
+
+.hero{background:linear-gradient(160deg,var(--navy-deep) 0%,var(--navy) 45%,var(--blue) 100%);color:#fff;position:relative;overflow:hidden;padding:74px 0 66px}
+.hero:before{content:"";position:absolute;inset:0;opacity:.18;background-image:radial-gradient(circle at 82% 18%,rgba(255,255,255,.35) 0 1px,transparent 1px);background-size:26px 26px}
+.hero:after{content:"";position:absolute;right:-120px;top:-120px;width:460px;height:460px;border-radius:50%;border:1px solid rgba(255,255,255,.12);box-shadow:0 0 0 60px rgba(255,255,255,.04),0 0 0 120px rgba(255,255,255,.03)}
+.hero .in{position:relative;z-index:2;max-width:1180px;margin:0 auto;padding:0 26px}
+.kick{display:inline-block;font-size:10.5px;font-weight:800;letter-spacing:.22em;text-transform:uppercase;color:var(--gold-pale);border:1px solid rgba(199,154,75,.6);border-radius:30px;padding:6px 15px;background:rgba(199,154,75,.1)}
+.hero h1{font-family:var(--display);font-size:clamp(2.1rem,5vw,3.5rem);line-height:1.12;margin:22px 0 12px;letter-spacing:.005em;max-width:830px}
+.hero h1 em{font-style:normal;color:#F0C87A}
+.hero .lead{font-size:16px;line-height:1.75;color:#D7E7F6;max-width:720px;margin:0 0 26px}
+.hero-cta{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-bottom:30px}
+.btn{display:inline-flex;align-items:center;gap:9px;font-family:var(--body);font-weight:800;font-size:14px;text-decoration:none;padding:13px 22px;border-radius:7px;transition:transform .15s,box-shadow .15s;cursor:pointer}
+.btn-primary{background:var(--gold);color:var(--navy-deep);box-shadow:0 4px 0 #96732F}
+.btn-primary:hover{transform:translateY(-2px)}
+.btn-ghost{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.55)}
+.btn-ghost:hover{background:rgba(255,255,255,.1)}
+.chips{display:flex;gap:8px;flex-wrap:wrap;max-width:900px}
+.chip{font-size:12px;font-weight:700;color:#EAF3FB;text-decoration:none;background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.22);border-radius:30px;padding:7px 14px;transition:background .16s}
+.chip:hover{background:rgba(255,255,255,.2)}
+
+.notice{background:var(--sky-2);border-bottom:1px solid var(--line)}
+.notice .in{max-width:1180px;margin:0 auto;padding:13px 26px;display:flex;gap:11px;align-items:flex-start;font-size:12.5px;color:var(--ink-2)}
+.notice b{color:var(--navy)}
+.notice .ic{flex:none;width:19px;height:19px;border-radius:50%;background:var(--blue);color:#fff;font-size:12px;font-weight:800;display:grid;place-items:center;margin-top:1px}
+
+section{padding:64px 0}
+.sec-hd{text-align:center;max-width:720px;margin:0 auto 38px}
+.sec-hd .eyebrow{font-size:11px;font-weight:800;letter-spacing:.2em;text-transform:uppercase;color:var(--blue)}
+.sec-hd h2{font-family:var(--display);font-size:clamp(1.7rem,3.6vw,2.5rem);color:var(--navy);margin:10px 0 8px;line-height:1.2}
+.sec-hd p{font-size:14.5px;color:var(--muted);margin:0}
+.alt{background:var(--wash)}
+
+.grid{display:grid;gap:18px}
+.g4{grid-template-columns:repeat(4,1fr)}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:22px;text-decoration:none;color:inherit;box-shadow:0 3px 14px rgba(18,58,99,.05);transition:transform .18s,box-shadow .18s,border-color .18s;display:flex;flex-direction:column}
+.card:hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(18,58,99,.12);border-color:var(--blue-2)}
+.card .cic{width:44px;height:44px;border-radius:10px;background:var(--sky);color:var(--blue);display:grid;place-items:center;margin-bottom:15px}
+.card .cic svg{width:24px;height:24px}
+.card h3{font-family:var(--display);font-size:17px;color:var(--navy);margin:0 0 7px;line-height:1.3}
+.card p{font-size:12.8px;color:var(--ink-2);margin:0 0 14px;line-height:1.65}
+.card .cmeta{margin-top:auto;font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--blue)}
+.card .cmeta span{display:inline-block;margin-left:4px;color:var(--gold)}
+
+.spec-row{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.spec{background:#fff;border:1px solid var(--line);border-left:4px solid var(--blue-2);border-radius:8px;padding:22px 24px;display:flex;flex-direction:column;gap:6px}
+.spec h3{font-family:var(--display);font-size:18px;color:var(--navy);margin:0}
+.spec p{font-size:13px;color:var(--ink-2);margin:0}
+.spec .slink{font-size:12.5px;font-weight:800;color:var(--blue);text-decoration:none;margin-top:8px;align-self:flex-start}
+
+.cities{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;max-width:980px;margin:0 auto 26px}
+.city{font-size:12px;font-weight:700;color:var(--navy);background:#fff;border:1px solid var(--line);border-radius:6px;padding:7px 12px;text-decoration:none;transition:all .16s}
+.city:hover{background:var(--blue);color:#fff;border-color:var(--blue)}
+.regions{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px;max-width:1000px;margin:0 auto}
+.region{background:var(--sky-2);border:1px solid var(--line-2);border-radius:8px;padding:14px 16px}
+.region b{font-size:13px;color:var(--navy)}
+.region span{display:block;font-size:11.5px;color:var(--muted);margin-top:3px}
+
+.help{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.help-item{text-align:center;padding:26px 20px}
+.help-item .hic{width:66px;height:66px;margin:0 auto 16px;border-radius:50%;background:var(--sky);color:var(--blue);display:grid;place-items:center}
+.help-item .hic svg{width:30px;height:30px}
+.help-item h3{font-family:var(--display);font-size:18px;color:var(--navy);margin:0 0 8px}
+.help-item p{font-size:13px;color:var(--ink-2);margin:0}
+
+.plans{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.plan{background:#fff;border:1px solid var(--line);border-radius:10px;padding:20px;position:relative}
+.plan .pic{width:40px;height:40px;border-radius:9px;background:var(--gold-pale);color:#96732F;display:grid;place-items:center;margin-bottom:12px}
+.plan .pic svg{width:22px;height:22px}
+.plan h3{font-size:15px;color:var(--navy);margin:0 0 7px;font-family:var(--display)}
+.plan p{font-size:12.5px;color:var(--ink-2);margin:0}
+.durations{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:22px}
+.dur{background:var(--sky-2);border:1px solid var(--line);border-radius:8px;padding:15px;text-align:center}
+.dur b{display:block;font-family:var(--display);font-size:15px;color:var(--navy)}
+.dur span{font-size:11.5px;color:var(--muted)}
+
+.duties{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.duty{display:flex;gap:12px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:8px;padding:16px}
+.duty .dic{flex:none;width:34px;height:34px;border-radius:8px;background:var(--sky);color:var(--blue);display:grid;place-items:center}
+.duty .dic svg{width:18px;height:18px}
+.duty h4{font-size:13.5px;color:var(--navy);margin:1px 0 3px}
+.duty p{font-size:11.8px;color:var(--muted);margin:0;line-height:1.55}
+
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;counter-reset:step}
+.step{position:relative;padding:30px 20px 20px;text-align:center;background:#fff;border:1px solid var(--line);border-radius:10px}
+.step:before{counter-increment:step;content:counter(step);position:absolute;top:-18px;left:50%;transform:translateX(-50%);width:38px;height:38px;border-radius:50%;background:var(--blue);color:#fff;font-weight:800;font-size:15px;display:grid;place-items:center;box-shadow:0 3px 0 var(--navy-deep)}
+.step h3{font-family:var(--display);font-size:15px;color:var(--navy);margin:8px 0 6px}
+.step p{font-size:12.3px;color:var(--ink-2);margin:0}
+
+.faq{max-width:840px;margin:0 auto}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:9px;margin-bottom:11px;overflow:hidden}
+.faq summary{cursor:pointer;list-style:none;padding:17px 20px;font-size:14.5px;font-weight:700;color:var(--navy);display:flex;justify-content:space-between;align-items:center;gap:12px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary:after{content:"+";font-size:20px;color:var(--blue);font-weight:400;line-height:1}
+.faq details[open] summary:after{content:"\2212"}
+.faq .fa{padding:0 20px 18px;font-size:13.2px;color:var(--ink-2);line-height:1.75;margin:0}
+
+.cta{background:linear-gradient(135deg,var(--navy-deep),var(--blue));color:#fff;text-align:center;padding:70px 0}
+.cta h2{font-family:var(--display);font-size:clamp(1.7rem,3.6vw,2.4rem);margin:0 0 12px}
+.cta p{color:#D7E7F6;font-size:15px;max-width:600px;margin:0 auto 26px}
+.cta .btn-primary{background:var(--gold);color:var(--navy-deep)}
+.cta small{display:block;margin-top:20px;color:#A9C6E0;font-size:11.5px}
+
+footer{background:var(--navy-deep);color:#B9D0E6;padding:46px 0 30px;font-size:12.5px}
+.fgrid{display:grid;grid-template-columns:1.5fr repeat(3,1fr);gap:30px;margin-bottom:30px}
+.fbrand img{width:50px;height:50px;border-radius:50%;background:#fff;margin-bottom:12px}
+.fbrand b{display:block;color:#fff;font-family:var(--display);font-size:17px}
+.fbrand p{line-height:1.7;margin-top:8px;max-width:260px}
+.fcol b{display:block;color:#fff;font-size:12px;letter-spacing:.1em;text-transform:uppercase;margin-bottom:12px}
+.fcol a{display:block;color:#B9D0E6;text-decoration:none;padding:4px 0}
+.fcol a:hover{color:#fff}
+.fdisc{border-top:1px solid rgba(255,255,255,.13);padding-top:20px;color:#8FAFCB;line-height:1.7;font-size:11.5px}
+
+.clt-float{position:fixed;right:16px;top:50%;transform:translateY(-50%);z-index:9998;display:flex;flex-direction:column;align-items:center;text-decoration:none;filter:drop-shadow(0 4px 10px rgba(12,43,74,.25))}
+.clt-bubble{position:relative;background:var(--navy);color:#fff;border-radius:12px;padding:10px 14px;text-align:left;box-shadow:inset 0 0 0 1px rgba(255,255,255,.18);margin-bottom:9px}
+.clt-bubble:after{content:"";position:absolute;left:50%;bottom:-7px;transform:translateX(-50%);border-left:8px solid transparent;border-right:8px solid transparent;border-top:8px solid var(--navy)}
+.clt-bubble b{display:block;font-family:var(--display);font-size:15px;line-height:1.2}
+.clt-bubble span{display:block;font-size:11px;font-weight:700;margin-top:3px;white-space:nowrap;opacity:.92}
+.clt-avatar{width:76px;height:76px;border-radius:50%;overflow:hidden;border:3px solid var(--gold);box-shadow:0 0 0 2px #fff,0 0 0 4px var(--navy);animation:cltBob 3.4s ease-in-out infinite}
+.clt-avatar img{width:100%;height:100%;object-fit:cover;display:block}
+.clt-wa{width:40px;height:40px;border-radius:50%;background:#25D366;display:grid;place-items:center;margin-top:-12px;border:2.5px solid #fff;position:relative;z-index:2;padding:9px;transition:transform .18s}
+.clt-float:hover .clt-wa{transform:scale(1.08)}
+.clt-wa svg{width:100%;height:100%}
+.clt-tip{position:absolute;right:96px;top:50%;transform:translateY(-50%);white-space:nowrap;font-size:11px;font-weight:800;color:var(--navy);background:#fff;border:1px solid var(--gold);border-radius:6px;padding:6px 10px;opacity:0;pointer-events:none;transition:opacity .18s}
+.clt-float:hover .clt-tip{opacity:1}
+@keyframes cltBob{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+
+/* ===== hospital guide / specialties / guides / emergency (reference-site architecture) ===== */
+.emer{background:var(--navy-deep);color:#fff;border-bottom:3px solid var(--gold)}
+.emer .in{max-width:1180px;margin:0 auto;padding:12px 26px;display:flex;gap:22px;align-items:center;flex-wrap:wrap;font-size:13px}
+.emer b{font-family:var(--display);font-size:14px;color:#F0C87A}
+.emer span{font-weight:600;color:#D7E7F6}
+.emer strong{font-size:17px;color:#fff;margin-left:3px}
+.emer .emer-note{margin-left:auto;font-size:11px;font-weight:400;color:#9FBBD4}
+
+.sec-hd p b{color:var(--navy)}
+
+.hosp-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.hosp{background:#fff;border:1px solid var(--line);border-radius:10px;padding:18px 18px 16px;text-decoration:none;
+  display:flex;flex-direction:column;box-shadow:0 3px 14px rgba(18,58,99,.05);transition:transform .18s,box-shadow .18s,border-color .18s}
+.hosp:hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(18,58,99,.12);border-color:var(--blue-2)}
+.hosp-tags{display:flex;gap:6px;margin-bottom:11px}
+.hosp-grade,.hosp-ver{font-size:10px;font-weight:800;letter-spacing:.06em;border-radius:4px;padding:3px 8px}
+.hosp-grade{background:var(--navy);color:#fff}
+.hosp-ver{background:var(--gold-pale);color:#8A6A24;border:1px solid #E4CE9C}
+.hosp h3{font-family:var(--display);font-size:15px;color:var(--navy);line-height:1.32;margin:0 0 4px}
+.hosp-zh{font-size:12px;color:var(--muted);margin:0 0 12px}
+.hosp-meta{display:flex;flex-direction:column;gap:5px;margin-bottom:11px}
+.hosp-city{font-size:11.5px;font-weight:800;color:var(--blue);letter-spacing:.03em}
+.hosp-spec{font-size:12px;color:var(--ink-2)}
+.hosp-tel{font-size:13px;font-weight:700;color:var(--navy);margin-top:auto;padding-top:10px;border-top:1px dashed var(--line)}
+.hosp-note{display:block;font-size:10.5px;color:var(--muted);margin-top:6px}
+.src-note{max-width:960px;margin:20px auto 0;font-size:11.5px;line-height:1.7;color:var(--muted);text-align:center}
+
+.spx-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.spx{background:#fff;border:1px solid var(--line);border-left:4px solid var(--blue-2);border-radius:8px;
+  padding:17px 19px;text-decoration:none;display:flex;flex-direction:column;transition:transform .16s,border-color .16s,box-shadow .16s}
+.spx:hover{transform:translateY(-2px);border-color:var(--blue);box-shadow:0 8px 20px rgba(18,58,99,.08)}
+.spx b{font-family:var(--display);font-size:15.5px;color:var(--navy)}
+.spx-zh{font-size:12px;color:var(--gold);font-weight:700;margin-top:2px}
+.spx-d{font-size:12.3px;color:var(--ink-2);line-height:1.6;margin-top:8px}
+.spx-go{font-size:11.5px;font-weight:800;color:var(--blue);margin-top:11px;letter-spacing:.03em}
+
+.art-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.art{background:#fff;border:1px solid var(--line);border-radius:10px;padding:22px;text-decoration:none;display:flex;flex-direction:column;
+  transition:transform .18s,box-shadow .18s,border-color .18s}
+.art:hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(18,58,99,.12);border-color:var(--blue-2)}
+.art-tag{font-size:10px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--blue);background:var(--sky);
+  border-radius:20px;padding:4px 10px;align-self:flex-start}
+.art h3{font-family:var(--display);font-size:16px;color:var(--navy);line-height:1.4;margin:13px 0 7px}
+.art p{font-size:12.5px;color:var(--ink-2);line-height:1.65;margin:0 0 14px}
+.art-read{font-size:11.5px;font-weight:800;color:var(--blue);margin-top:auto}
+
+@media(max-width:1000px){.g4,.plans,.steps{grid-template-columns:repeat(2,1fr)}.fgrid{grid-template-columns:1fr 1fr}
+  .hosp-grid{grid-template-columns:repeat(2,1fr)}.spx-grid{grid-template-columns:repeat(2,1fr)}.art-grid{grid-template-columns:repeat(2,1fr)}
+  .emer .emer-note{margin-left:0;width:100%}}
+@media(max-width:820px){
+  .nav{display:none;position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;padding:10px 20px;box-shadow:0 8px 18px rgba(18,58,99,.1)}
+  .nav.open{display:flex}
+  .nav a{padding:11px 8px}
+  .nav-toggle{display:block}
+  .btn-top{display:none}
+  .g3,.g4,.g2,.plans,.steps,.duties,.spec-row,.help{grid-template-columns:1fr}
+  .hosp-grid,.spx-grid,.art-grid{grid-template-columns:1fr}
+  .emer .in{gap:8px 16px;font-size:12px}
+  .durations{grid-template-columns:repeat(2,1fr)}
+  .hero{padding:52px 0 44px}
+  section{padding:48px 0}
+}
+@media(max-width:560px){
+  .wrap,.topbar .in,.hero .in,.notice .in{padding-left:18px;padding-right:18px}
+  .clt-bubble{display:none}
+  .clt-float{right:8px;top:auto;bottom:16px;transform:none}
+  .clt-avatar{width:60px;height:60px;border-width:2px;box-shadow:0 0 0 2px #fff,0 0 0 3px var(--navy)}
+  .clt-wa{width:34px;height:34px;margin-top:-10px;padding:8px}
+  .clt-tip{display:none}
+  .fgrid{grid-template-columns:1fr}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.clt-avatar{animation:none}.clt-wa,.clt-tip{transition:none}}
+
+
+/* ===== independent detail pages ===== */
+.crumb{font-size:12px;color:var(--muted);margin-bottom:16px}
+.crumb a{color:var(--blue);text-decoration:none;font-weight:700}
+.crumb a:hover{text-decoration:underline}
+.crumb span{margin:0 7px;color:var(--line)}
+.crumb b{color:var(--ink-2)}
+.detail-hero{background:linear-gradient(160deg,var(--navy-deep) 0%,var(--navy) 55%,var(--blue) 100%);color:#fff;padding:52px 0 46px;position:relative;overflow:hidden}
+.detail-hero:before{content:"";position:absolute;right:-100px;top:-100px;width:380px;height:380px;border-radius:50%;border:1px solid rgba(255,255,255,.12);box-shadow:0 0 0 50px rgba(255,255,255,.04),0 0 0 100px rgba(255,255,255,.03)}
+.detail-hero .wrap{position:relative;z-index:2}
+.detail-hero .kick{color:var(--gold-pale)}
+.detail-hero h1{font-family:var(--display);font-size:clamp(1.9rem,4vw,2.8rem);line-height:1.15;margin:16px 0 12px;max-width:820px}
+.detail-hero .lead{font-size:15.5px;line-height:1.75;color:#D7E7F6;max-width:760px;margin:0}
+.nav a.active{background:var(--sky);color:var(--navy)}
+.back-link{display:inline-flex;align-items:center;gap:7px;font-size:12.5px;font-weight:800;color:var(--blue);text-decoration:none;background:var(--sky);border:1px solid var(--line);border-radius:6px;padding:8px 13px;margin-top:22px}
+.back-link:hover{background:var(--blue);color:#fff;border-color:var(--blue)}
+.detail-note{max-width:920px;margin:22px auto 0;font-size:11.5px;line-height:1.75;color:var(--muted);text-align:center}
+.lead-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.lead-item{background:#fff;border:1px solid var(--line);border-top:3px solid var(--blue-2);border-radius:10px;padding:22px}
+.lead-item .lic{width:44px;height:44px;border-radius:10px;background:var(--sky);color:var(--blue);display:grid;place-items:center;margin-bottom:14px}
+.lead-item .lic svg{width:23px;height:23px}
+.lead-item h3{font-family:var(--display);font-size:16px;color:var(--navy);margin:0 0 7px}
+.lead-item p{font-size:12.8px;color:var(--ink-2);margin:0;line-height:1.65}
+.timeline{max-width:880px;margin:0 auto}
+.tl{display:flex;gap:16px;padding:0 0 22px;position:relative}
+.tl:not(:last-child):before{content:"";position:absolute;left:19px;top:40px;bottom:0;width:2px;background:var(--line)}
+.tl-n{flex:none;width:40px;height:40px;border-radius:50%;background:var(--blue);color:#fff;font-weight:800;display:grid;place-items:center;position:relative;z-index:2;box-shadow:0 3px 0 var(--navy-deep)}
+.tl h3{font-family:var(--display);font-size:16.5px;color:var(--navy);margin:6px 0 5px}
+.tl p{font-size:13px;color:var(--ink-2);margin:0;line-height:1.7}
+@media(max-width:820px){.lead-grid{grid-template-columns:1fr}.detail-hero{padding:44px 0 38px}}
+
+</style>
+</head>
+<body>
+<header class="topbar"><div class="in">
+  <a class="brand" href="index.html"><img src="logo-circle.png" alt="CHINA LINK CARE"><span class="brand-tx">CHINA LINK CARE<small>Your link to care in China</small></span></a>
+  <button class="nav-toggle" aria-label="Menu" onclick="document.getElementById('nav').classList.toggle('open')">☰</button>
+  <nav class="nav" id="nav">
+    <a href="index.html">Home</a>
+    <a href="hospitals.html" class="active">Hospitals</a>
+    <a href="specialties.html">Specialties</a>
+    <a href="index.html#explore">Find Care</a>
+    <a href="companion.html">Companions</a>
+    <a href="index.html#how">How it works</a>
+    <a href="index.html#guides">Guides</a>
+    <a href="index.html#faq">FAQ</a>
+  </nav>
+  <a class="lang" href="#">EN</a>
+  <a class="btn-top" href="#contact">Get in touch</a>
+</div></header>
+<section class="detail-hero"><div class="wrap">
+  <div class="crumb"><a href="index.html">Home</a><span>/</span><a href="index.html#explore">Find Care</a><span>/</span><b>Private & JCI Hospitals</b></div>
+  <span class="kick">CHINA LINK CARE · Hospital guide</span>
+  <h1>Private and internationally accredited hospitals</h1>
+  <p class="lead">Private facilities often offer English-speaking staff and shorter waits. Accreditation, services and charges should be confirmed directly with each provider — a listing here is information only, not a recommendation.</p>
+  <a class="back-link" href="index.html">← Back to CHINA LINK CARE home</a>
+</div></section>
+<div class="notice"><div class="in"><span class="ic">i</span><div><b>For planned care, not emergencies.</b> CHINA LINK CARE is an independent coordination service, not a hospital or medical provider. We do not give medical advice; all treatment decisions and charges are confirmed by the receiving hospital. In an emergency, contact local emergency services immediately.</div></div></div>
+<div class="emer"><div class="in"><b>In a medical emergency?</b><span>Ambulance <strong>120</strong></span><span>Police <strong>110</strong></span><span>Fire <strong>119</strong></span><span class="emer-note">Call local emergency services immediately — this service is for planned care only.</span></div></div>
+<section><div class="wrap">
+<div class="sec-hd"><span class="eyebrow">Hospital guide</span><h2>What to check at private hospitals</h2><p>Private facilities often offer English-speaking staff and shorter waits. Accreditation, services and charges should be confirmed directly with each provider — a listing here is information only, not a recommendation.</p></div>  <div class="lead-grid">
+      <div class="lead-item"><span class="lic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l8 3v6c0 5-3.5 8.5-8 11-4.5-2.5-8-6-8-11V5z"/><path d="M9 12l2 2 4-4"/></svg></span><h3>Accreditation & registration</h3><p>Private hospitals and international wings vary in accreditation and licensing. Ask the provider for current documents and confirm which departments are covered.</p></div>
+      <div class="lead-item"><span class="lic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg></span><h3>English-speaking staff</h3><p>English support is often more available in private facilities, but it is not guaranteed in every department. Confirm the language arrangement for your specific visit.</p></div>
+      <div class="lead-item"><span class="lic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h4l2 5-3 2a12 12 0 0 0 5 5l2-3 5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 4 5a2 2 0 0 1 2-2z"/></svg></span><h3>Written estimates</h3><p>Ask for an itemised written estimate after the hospital reviews your records. We do not quote treatment prices; any coordination fees are quoted separately.</p></div>
+  </div>
+  <p class="detail-note">We do not hold a list of verified private hospitals or partnerships, and we do not endorse any provider. Treat all directories as a starting point for your own checks.</p>
+</div></section>
+<section class="cta" id="contact"><div class="wrap">
+  <h2>Start with a conversation</h2>
+  <p>Tell us your treatment area, preferred cities and rough dates. We will come back with the information we can provide and a clear, itemised outline of any support — no obligation.</p>
+  <a class="btn btn-primary" href="https://wa.me/8613235862025" target="_blank" rel="noopener">Chat on WhatsApp →</a>
+  <small>Independent travel coordination · not medical advice · no treatment or provider claims</small>
+</div></section>
+<footer><div class="wrap">
+  <div class="fgrid">
+    <div class="fbrand"><img src="logo-circle.png" alt=""><b>CHINA LINK CARE</b>
+      <p>Practical support for people planning medical travel to China — information, hospital shortlisting and English-speaking companions.</p></div>
+    <div class="fcol"><b>Explore</b><a href="hospitals.html">Hospitals</a><a href="specialties.html">Specialties</a><a href="companion.html">Companions</a><a href="see-a-doctor.html">Guides</a></div>
+    <div class="fcol"><b>Plan</b><a href="index.html#how">How it works</a><a href="index.html#faq">FAQ</a><a href="#contact">Get in touch</a></div>
+    <div class="fcol"><b>Related</b><a href="../index.html">CHINA LINK TRAVEL</a><a href="medical-visa.html">Medical visa</a><a href="china-apps.html">China apps</a></div>
+  </div>
+  <div class="fdisc">CHINA LINK CARE is an independent coordination service and is not a hospital, clinic or medical provider. Nothing on this site constitutes medical advice, diagnosis, or a claim about any treatment, outcome or provider. Hospital listings are informational and are not confirmed appointments, partnerships or endorsements. Policies and requirements may change — verify all current rules with official sources before you travel. Companion and coordination services are quoted separately from any hospital charges.</div>
+</div></footer>
+<a class="clt-float" href="https://wa.me/8613235862025" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+  <span class="clt-tip">Chat on WhatsApp</span>
+  <span class="clt-bubble"><b>Hi, I'm Vivi</b><span>Ask about medical travel</span></span>
+  <span class="clt-avatar"><img src="vivi-avatar.webp" alt="Vivi"></span>
+  <span class="clt-wa"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91C21.96 6.45 17.5 2 12.04 2zm0 18.03a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.24-8.24 2.2 0 4.27.86 5.83 2.42a8.2 8.2 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.24 8.23zm4.52-6.16c-.25-.12-1.47-.73-1.7-.81-.23-.08-.4-.12-.57.13-.17.25-.65.81-.8.98-.15.17-.3.19-.55.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.24-1.47-1.38-1.72-.15-.25-.02-.38.11-.5.12-.12.25-.3.38-.45.12-.15.17-.25.25-.42.08-.17.04-.31-.02-.44-.06-.12-.56-1.35-.77-1.84-.2-.5-.41-.43-.56-.44h-.48c-.17 0-.44.06-.67.31-.23.25-.88.86-.88 2.1s.9 2.43 1.03 2.6c.12.17 1.78 2.71 4.31 3.8.6.26 1.07.42 1.44.53.6.19 1.15.16 1.58.1.48-.07 1.47-.6 1.68-1.19.2-.59.2-1.09.14-1.19-.06-.1-.23-.16-.48-.28z"/></svg></span>
+</a>
+
+</body>
+</html>
